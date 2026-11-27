@@ -1,7 +1,7 @@
 # CHUKWU CHIJIOKE PETER
 **Senior Full-Stack Software Engineer** · Go · NestJS · Next.js · React Native · Distributed Systems
 
-Abuja, Nigeria · +234 814 711 0312 · [peterchijioke1@gmail.com](mailto:peterchijioke1@gmail.com)  
+Abuja, Nigeria · +234 916 577 9804 · [chukwu.chijioke.peter@gmail.com](mailto:chukwu.chijioke.peter@gmail.com)  
 [GitHub](https://github.com/peterchijioke) · [LinkedIn](https://linkedin.com/in/chijioke-peter/) · [npm](https://www.npmjs.com/~peterchijioke)
 
 ---
