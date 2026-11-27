@@ -2,13 +2,13 @@
 **Senior Full-Stack Software Engineer** · Go · NestJS · Next.js · React Native · Distributed Systems
 
 Abuja, Nigeria · +234 814 711 0312 · [peterchijioke1@gmail.com](mailto:peterchijioke1@gmail.com)  
-[GitHub](https://github.com/peterchijioke) · [LinkedIn](https://linkedin.com/in/chijioke-peter/)
+[GitHub](https://github.com/peterchijioke) · [LinkedIn](https://linkedin.com/in/chijioke-peter/) · [npm](https://www.npmjs.com/~peterchijioke)
 
 ---
 
 ## Professional Summary
 
-Senior Full-Stack Software Engineer with **7+ years of experience** architecting and shipping scalable web, mobile, and distributed backend systems using **Go, NestJS, Node.js, Next.js, React, and React Native**. Proven track record delivering end-to-end production platforms across **food delivery, transport, fintech, e-commerce, and marketplaces**—specializing in event-driven microservices, real-time dispatch and WebSocket systems, multi-currency payment infrastructure, and cloud CI/CD deployments.
+Senior Full-Stack Software Engineer with **7+ years of experience** architecting and shipping scalable web, mobile, and distributed backend systems using **Go, NestJS, Node.js, Next.js, React, and React Native**. Proven track record delivering end-to-end production platforms and open-source financial infrastructure across **food delivery, transport, fintech, e-commerce, and marketplaces**—specializing in event-driven microservices, real-time dispatch and WebSocket systems, multi-rail payout engines, double-entry accounting, and cloud CI/CD deployments.
 
 ---
 
@@ -21,7 +21,7 @@ Senior Full-Stack Software Engineer with **7+ years of experience** architecting
 | **Frontend & Mobile** | Next.js, React, React Native, TailwindCSS, HTML5, CSS3 |
 | **Databases & Geo** | PostgreSQL, PostGIS, Redis (GEO & Caching), MongoDB, Firebase |
 | **DevOps & Cloud** | AWS (EC2, ECR, RDS), Docker, Docker Compose, Jenkins, GitHub Actions, CI/CD, Caddy, Nginx |
-| **Payments & Integrations** | Stripe, Stripe Connect, Flutterwave, Korapay, OneSignal, Webhooks |
+| **Payments, Compliance & Messaging** | Stripe, Stripe Connect, Flutterwave, Korapay, Avalara Track1099, OneSignal, Twilio, Termii, Sendchamp, Africa's Talking, Meta WhatsApp, Webhooks |
 | **Testing & Tools** | Jest, Cypress, Unit & Integration Testing, Git, Algolia, Figma, SEO |
 
 ---
@@ -71,6 +71,15 @@ Senior Full-Stack Software Engineer with **7+ years of experience** architecting
 - Built core features for the **NPF Microfinance** mobile app, including account management and transaction history.
 - Developed the **Veritasi** real estate mobile platform with property search and listing management.
 - Maintained production stability through peer code reviews and automated testing.
+
+---
+
+## Open Source & Published Packages
+
+- **[@peterchijioke/omni-payout](https://www.npmjs.com/package/@peterchijioke/omni-payout)** — Unified multi-rail marketplace payout and transfer engine bridging **Stripe Connect** (US/Europe) and **Flutterwave / NIP** bank transfers & Mobile Money (Africa).
+- **[@peterchijioke/marketplace-w9-compliance](https://www.npmjs.com/package/@peterchijioke/marketplace-w9-compliance)** — Turnkey **IRS Form W-9** collection, **AES-256-GCM** TIN encryption, **Avalara Track1099** integration, and payout compliance guards for marketplaces.
+- **[@peterchijioke/marketplace-ledger-engine](https://www.npmjs.com/package/@peterchijioke/marketplace-ledger-engine)** — Fault-tolerant **double-entry accounting** and multi-split fund distribution engine for marketplaces, platforms, and fintechs.
+- **[afro-relay](https://www.npmjs.com/package/afro-relay)** — Zero-dependency multi-provider **SMS & OTP failover router** with telco-aware circuit breaking for African messaging APIs (**Termii, Sendchamp, Africa's Talking, Twilio, Meta WhatsApp**).
 
 ---
 
