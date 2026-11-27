@@ -1,5 +1,5 @@
 # CHUKWU CHIJIOKE PETER
-**Senior Full-Stack Software Engineer** · Go · Next.js · React Native · Distributed Systems
+**Senior Full-Stack Software Engineer** · Go · NestJS · Next.js · React Native · Distributed Systems
 
 Abuja, Nigeria · +234 814 711 0312 · [peterchijioke1@gmail.com](mailto:peterchijioke1@gmail.com)  
 [GitHub](https://github.com/peterchijioke) · [LinkedIn](https://linkedin.com/in/chijioke-peter/)
@@ -8,7 +8,7 @@ Abuja, Nigeria · +234 814 711 0312 · [peterchijioke1@gmail.com](mailto:peterch
 
 ## Professional Summary
 
-Senior Full-Stack Software Engineer with **6+ years of experience** architecting and shipping scalable web, mobile, and backend systems using **Go, Next.js, React, and React Native**. Proven track record delivering end-to-end production platforms across **transport, fintech, e-commerce, and marketplaces**—specializing in high-concurrency APIs, real-time WebSocket systems, event-driven architectures, and payment infrastructure.
+Senior Full-Stack Software Engineer with **7+ years of experience** architecting and shipping scalable web, mobile, and distributed backend systems using **Go, NestJS, Node.js, Next.js, React, and React Native**. Proven track record delivering end-to-end production platforms across **food delivery, transport, fintech, e-commerce, and marketplaces**—specializing in event-driven microservices, real-time dispatch and WebSocket systems, multi-currency payment infrastructure, and cloud CI/CD deployments.
 
 ---
 
@@ -17,16 +17,26 @@ Senior Full-Stack Software Engineer with **6+ years of experience** architecting
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | Go, TypeScript, JavaScript (ES6+) |
-| **Backend** | Go, Node.js, Gin, GORM, REST APIs, WebSockets, Microservices, Event-Driven Systems, JWT |
+| **Backend & Distributed Systems** | Go, NestJS, Node.js, Gin, GORM, NATS, REST APIs, WebSockets, Socket.IO, Microservices, Event-Driven Systems, JWT |
 | **Frontend & Mobile** | Next.js, React, React Native, TailwindCSS, HTML5, CSS3 |
-| **Databases** | PostgreSQL, MongoDB, Redis, Firebase |
-| **DevOps & Infra** | Docker, Docker Compose, GitHub Actions, CI/CD, Nginx |
-| **Payments & Integrations** | Stripe, Stripe Connect, Korapay, Webhooks |
+| **Databases & Geo** | PostgreSQL, PostGIS, Redis (GEO & Caching), MongoDB, Firebase |
+| **DevOps & Cloud** | AWS (EC2, ECR, RDS), Docker, Docker Compose, Jenkins, GitHub Actions, CI/CD, Caddy, Nginx |
+| **Payments & Integrations** | Stripe, Stripe Connect, Flutterwave, Korapay, OneSignal, Webhooks |
 | **Testing & Tools** | Jest, Cypress, Unit & Integration Testing, Git, Algolia, Figma, SEO |
 
 ---
 
 ## Professional Experience
+
+### Senior Software Engineer — WakaEat
+*Jun 2026 – Present · Remote*  
+*Stack: NestJS, Node.js, TypeScript, NATS, PostgreSQL (PostGIS), Redis, Socket.IO, Stripe, Flutterwave, OneSignal, Docker, Jenkins, AWS (EC2, ECR, RDS), Caddy*
+
+- Engineered and maintained an **8-service event-driven microservices platform** (API Gateway, Orders, Delivery, Payments, Restaurants, Users, Notifications, Trainings) communicating over **NATS** for a multi-region food delivery ecosystem.
+- Built and optimized a **real-time courier dispatch engine** using **Redis GEO** progressive proximity rings with **PostGIS** spatial fallback, live trip distance/duration calculations, and automated courier offer cascades.
+- Implemented **multi-currency payment, tax (VAT), and payout workflows** integrating **Stripe** and **Flutterwave**, including vendor settlements, courier cashouts, ledger accounting, and webhook processing.
+- Delivered low-latency **real-time order tracking, in-app chat, and multi-app push notifications** via **Socket.IO** and **OneSignal** across customer, courier, and restaurant apps.
+- Managed **multi-environment CI/CD pipelines** (`develop`, `sandbox`, `production`) using **Jenkins, Docker, Amazon ECR, AWS EC2, and Caddy**, migrating ECR auth to EC2 IAM instance roles for secure automated releases.
 
 ### Senior Software Engineer — Amabills Technologies
 *Feb 2024 – Present · Abuja, Nigeria (Hybrid)*  
