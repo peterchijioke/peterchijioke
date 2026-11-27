@@ -39,7 +39,7 @@ Senior Full-Stack Software Engineer with **7+ years of experience** architecting
 - Managed **multi-environment CI/CD pipelines** (`develop`, `sandbox`, `production`) using **Jenkins, Docker, Amazon ECR, AWS EC2, and Caddy**, migrating ECR auth to EC2 IAM instance roles for secure automated releases.
 
 ### Senior Software Engineer — Amabills Technologies
-*Feb 2024 – Present · Abuja, Nigeria (Hybrid)*  
+*Feb 2024 – Oct 2026 · Abuja, Nigeria (Hybrid)*  
 *Stack: Go, Node.js, Next.js, React Native*
 
 - Architected and built **Lodapoint**, a multi-modal transport platform supporting ride-hailing, truck logistics, and tricycle services.
