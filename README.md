@@ -1,190 +1,89 @@
 # CHUKWU CHIJIOKE PETER
+**Senior Full-Stack Software Engineer** · Go · Next.js · React Native · Distributed Systems
 
-**Senior Full-Stack Software Engineer**  
-Go | Next.js | React Native | Distributed Systems  
-
-Abuja, Nigeria  
-+234 814 711 0312  
-peterchijioke1@gmail.com  
-
-GitHub: https://github.com/peterchijioke  
-LinkedIn: https://linkedin.com/in/chijioke-peter/
+Abuja, Nigeria · +234 814 711 0312 · [peterchijioke1@gmail.com](mailto:peterchijioke1@gmail.com)  
+[GitHub](https://github.com/peterchijioke) · [LinkedIn](https://linkedin.com/in/chijioke-peter/)
 
 ---
 
-# Professional Summary
+## Professional Summary
 
-Senior Full-Stack Software Engineer with **6+ years of experience** building scalable web and mobile platforms using **Go, Next.js, React, and React Native**.
-
-Experienced in designing **high-performance backend services, microservice architectures, and real-time systems** powering production applications across **transport, fintech, e-commerce, and marketplace platforms**.
-
-Proven ability to deliver **end-to-end systems**, from Go backend APIs and distributed systems to responsive web interfaces and cross-platform mobile applications.
-
-Strong expertise in **REST APIs, WebSockets, payment integrations, event-driven architecture, and production system deployment.**
+Senior Full-Stack Software Engineer with **6+ years of experience** architecting and shipping scalable web, mobile, and backend systems using **Go, Next.js, React, and React Native**. Proven track record delivering end-to-end production platforms across **transport, fintech, e-commerce, and marketplaces**—specializing in high-concurrency APIs, real-time WebSocket systems, event-driven architectures, and payment infrastructure.
 
 ---
 
-# Technical Skills
+## Technical Skills
 
-## Languages
-Go, TypeScript, JavaScript (ES6+)
-
-## Backend Engineering
-Go  
-Node.js  
-REST APIs  
-WebSockets  
-Microservices Architecture  
-Event-Driven Systems
-
-## Frontend & Mobile
-Next.js  
-React  
-React Native  
-HTML5  
-CSS3  
-TailwindCSS
-
-## Databases
-PostgreSQL  
-MongoDB  
-Redis  
-Firebase
-
-## Infrastructure & DevOps
-Docker  
-Docker Compose  
-CI/CD  
-GitHub Actions  
-Nginx
-
-## Integrations
-Stripe  
-Korapay  
-Webhooks  
-Payment Processing
-
-## Testing & Quality
-Unit Testing  
-Integration Testing  
-Jest  
-Cypress
-
-## Tools
-Git  
-Figma  
-Algolia  
-SEO Optimization
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | Go, TypeScript, JavaScript (ES6+) |
+| **Backend** | Go, Node.js, Gin, GORM, REST APIs, WebSockets, Microservices, Event-Driven Systems, JWT |
+| **Frontend & Mobile** | Next.js, React, React Native, TailwindCSS, HTML5, CSS3 |
+| **Databases** | PostgreSQL, MongoDB, Redis, Firebase |
+| **DevOps & Infra** | Docker, Docker Compose, GitHub Actions, CI/CD, Nginx |
+| **Payments & Integrations** | Stripe, Stripe Connect, Korapay, Webhooks |
+| **Testing & Tools** | Jest, Cypress, Unit & Integration Testing, Git, Algolia, Figma, SEO |
 
 ---
 
-# Professional Experience
+## Professional Experience
 
-## Senior Software Engineer  
-**Amabills Technologies**  
-Feb 2024 – Present • Abuja, Nigeria (Hybrid)
+### Senior Software Engineer — Amabills Technologies
+*Feb 2024 – Present · Abuja, Nigeria (Hybrid)*  
+*Stack: Go, Node.js, Next.js, React Native*
 
-Stack: Go, Node.js, Next.js, React Native
+- Architected and built **Lodapoint**, a multi-modal transport platform supporting ride-hailing, truck logistics, and tricycle services.
+- Developed the **React Native** mobile app for ride booking, live driver tracking, and trip management.
+- Built the **Next.js** operations dashboard for fleet management, driver oversight, and real-time trip monitoring.
+- Designed high-concurrency REST APIs and WebSocket services for real-time location streaming, ride matching, and state synchronization.
 
-- Architected and built **Lodapoint**, a multi-modal transport platform supporting ride-hailing, truck logistics, and tricycle transport services.
-- Developed the **React Native mobile application** enabling ride booking, driver tracking, and trip management.
-- Built the **Next.js operations dashboard** for fleet management, driver oversight, and real-time trip monitoring.
-- Designed scalable **REST APIs and WebSocket services** for real-time location updates and concurrent ride bookings.
-- Contributed to backend architecture supporting **high-concurrency ride requests and real-time data synchronization**.
+### Full-Stack Software Engineer — JoinQ
+*Feb 2022 – Jan 2024 · Remote*  
+*Stack: Go, Next.js, React Native, Stripe*
 
----
+- Architected **JoinQ**, a digital queue management platform enabling customers to discover businesses and join service queues remotely.
+- Built the **React Native** business app for queue operations and payment configuration, alongside the **Next.js** customer web platform with live queue position tracking.
+- Designed **Go** backend services powering queue workflows, business accounts, and event-driven state synchronization across web and mobile clients.
+- Integrated **Stripe** for paid priority queue access and implemented **Stripe Connect** onboarding for merchant payouts.
 
-## Full-Stack Software Engineer  
-**JoinQ**  
-Feb 2022 – Jan 2024 • Remote
+### Frontend Developer — AFTJ Technologies
+*Feb 2021 – Jan 2022 · Remote (USA)*  
+*Stack: Next.js, React, Go*
 
-Stack: Go, Next.js, React Native, Stripe
+- Built the **Oneautomech** marketplace connecting vehicle owners with mechanics, implementing service listings, booking workflows, and real-time job tracking.
+- Integrated frontend applications with **Go** backend APIs.
+- Contributed to **Foodslop**, a food delivery platform, delivering restaurant discovery, order management, and delivery tracking features.
 
-- Architected and developed **JoinQ**, a digital queue management platform allowing customers to discover businesses and join service queues remotely.
-- Built a **React Native business application** for managing customer queues and configuring payment settings.
-- Developed a **Next.js customer platform** where users search businesses, join queues, and track queue positions in real time.
-- Designed and implemented **Go backend services** managing queue workflows, business accounts, and customer interactions.
-- Integrated **Stripe payments** allowing users to skip queues via paid priority access.
-- Implemented **Stripe Connect onboarding** enabling businesses to securely receive payments.
-- Ensured consistent queue state across mobile and web clients using **real-time updates and event-driven backend processes**.
+### Software Engineer — Xerde Limited
+*Feb 2020 – Jan 2021 · Lagos, Nigeria*  
+*Stack: Node.js, React Native*
 
----
-
-## Backend Engineer (Freelance)  
-**Payment Processing Service**  
-Remote | 2023
-
-Stack: Go, PostgreSQL, Docker, Webhooks
-
-- Designed and implemented a **Go-based payment processing service** supporting multi-currency transactions.
-- Implemented **idempotent payment APIs** preventing duplicate transactions.
-- Built secure **webhook processing infrastructure** using HMAC signature verification.
-- Designed a **double-entry ledger system** ensuring financial integrity and auditable transaction records.
-- Implemented **account balance management with fund locking** to support concurrent transactions.
+- Built core features for the **NPF Microfinance** mobile app, including account management and transaction history.
+- Developed the **Veritasi** real estate mobile platform with property search and listing management.
+- Maintained production stability through peer code reviews and automated testing.
 
 ---
 
-## Backend Engineer (Freelance)  
-**Patricia E-commerce Platform**  
-Remote | 2023
+## Selected Freelance Projects
 
-Stack: Go, Gin, PostgreSQL, GORM, Docker, Nginx, JWT, Korapay
+### Payment Processing Service — Backend Engineer
+*2023 · Remote · Stack: Go, PostgreSQL, Docker, Webhooks*
 
-- Developed a **production-grade e-commerce backend API** supporting product catalog, orders, payments, and user management.
-- Implemented **clean architecture** using handlers, services, repositories, and domain models.
-- Built **product and category management systems** supporting variants and multiple images.
-- Integrated **Korapay payment gateway** with webhook handling for transaction verification.
-- Implemented **JWT authentication, API key security, rate limiting, and monitoring middleware**.
-- Containerized the application using **Docker** and deployed with **Nginx reverse proxy and SSL**.
+- Built a multi-currency payment processing service in **Go** with idempotent APIs to prevent duplicate charges.
+- Designed a **double-entry ledger** and account balance system with fund locking for safe concurrent transactions.
+- Implemented secure webhook delivery and ingestion using **HMAC signature verification**.
 
----
+### Patricia E-commerce Platform — Backend Engineer
+*2023 · Remote · Stack: Go, Gin, PostgreSQL, GORM, Docker, Nginx, JWT, Korapay*
 
-## Frontend Developer  
-**AFTJ Technologies**  
-Feb 2021 – Jan 2022 • Remote (USA-based company)
-
-Stack: Next.js, React, Go
-
-- Built the **Oneautomech marketplace platform** connecting vehicle owners with mechanics for service bookings.
-- Implemented **booking workflows, service listings, and real-time job status tracking**.
-- Integrated frontend applications with **Go backend APIs**.
-- Contributed to the **Foodslop food delivery platform**, implementing restaurant discovery, order management, and delivery tracking features.
+- Engineered a production e-commerce backend using **clean architecture** (handlers, services, repositories, domain models) supporting product variants, multi-image catalogs, and order management.
+- Integrated **Korapay** with webhook-based transaction verification, plus JWT auth, API key security, rate limiting, and monitoring middleware.
+- Containerized with **Docker** and deployed behind an **Nginx** reverse proxy with SSL.
 
 ---
 
-## Software Engineer  
-**Xerde Limited**  
-Feb 2020 – Jan 2021 • Lagos, Nigeria
+## Education & Certifications
 
-Stack: Node.js, React Native
-
-- Developed core features for the **NPF Microfinance mobile application**, including account management and transaction history.
-- Built the **Veritasi real estate mobile platform** with property search and listing management.
-- Participated in **code reviews and testing** to maintain stable production releases.
-
----
-
-# Education
-
-**B.Sc. Computer Science**  
-Chukwuemeka Odumegwu Ojukwu University — 2019
-
-**OND Computer Engineering**  
-Covenant Polytechnic Owerrinta — 2015
-
----
-
-# Certifications
-
-Google Mobile Front-End Engineer  
-Succeeding in Web Development: Full Stack
-
----
-
-# Core Strengths
-
-- Designing scalable **Go backend systems**
-- Building **full-stack platforms (API → Web → Mobile)**
-- Developing **real-time systems using WebSockets**
-- **Payment systems and financial infrastructure**
-- Strong debugging, **system design, and performance optimization**
+- **B.Sc. Computer Science** — Chukwuemeka Odumegwu Ojukwu University *(2019)*
+- **OND Computer Engineering** — Covenant Polytechnic Owerrinta *(2015)*
+- **Certifications:** Google Mobile Front-End Engineer · Succeeding in Web Development: Full Stack
